@@ -43,7 +43,7 @@ Honest status after build and inspection.
 - [x] Zero numbers from old `data.json` (no 1,200+, no 34, no 45→3 min, no sub-100ms, no 100%).
 - [x] No employer, client, date or project outside section 8 of the brief.
 - [x] Every project card links to a page that exists, or to a `mailto:`.
-- [x] The CV button downloads `/Mohamed-Elhemaly-CV.pdf` (copied from `legacy/uploads/mohamed-elhemaly-cv-1775743116168.pdf`; replace with the graduated 2026 PDF export if available).
+- [x] The CV button downloads `/Mohamed-Elhemaly-CV.pdf` (updated with the Dec 3, 2026 1-page Cybersecurity & SOC Analyst CV from `origin/main`).
 - [ ] Optional drop-in real captures remaining for authenticated/local screens:
   - Wazzra authenticated workspace (`wazzra-dashboard.webp`, two phone screens, and 7 slides) — currently uses real `wazzra-login.webp` + honest typographic covers.
   - LIMS desktop build (4 screens) — currently uses honest typographic covers.
