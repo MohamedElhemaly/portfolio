@@ -1,10 +1,14 @@
-# Node dependencies
+# Dependencies
 node_modules/
-package-lock.json
 
-# Environment & runtime logs
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# Environment & logs
 .env
-.env.local
+.env*.local
 *.log
 npm-debug.log*
 
@@ -12,8 +16,8 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Explicitly ensure portfolio uploads and assets are tracked in Git
-!uploads/
-!uploads/**
-!assets/
-!assets/**
+# Explicitly track public assets & legacy site
+!public/
+!public/**
+!legacy/
+!legacy/**
